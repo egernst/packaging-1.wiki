@@ -1,4 +1,5 @@
-  wait_time="$1"
+ ```bash
+ wait_time="$1"
   sleep_time="$2"
   thing="$3"
   condition="$4"
@@ -18,3 +19,4 @@
 
   echo "wait for deployment $3 failed"
  exit 1
+```
